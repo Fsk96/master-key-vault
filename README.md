@@ -2,7 +2,7 @@
 
 
 
-A simple Python CLI tool to \*\*generate and securely store a master password\*\* intended to be used with an \*\*external password manager\*\* (e.g. Bitwarden, KeePass).
+A simple Python CLI tool to generate and securely store a master password.
 
 
 
@@ -43,8 +43,6 @@ This project focuses on \*\*secure key handling\*\*, modern cryptography primiti
 
 
 \- This tool \*\*does NOT replace a full password manager\*\*
-
-\- The generated master password \*\*must be copied and used in an external password manager\*\*
 
 \- If the passphrase is lost, \*\*the master password cannot be recovered\*\*
 
@@ -138,23 +136,19 @@ pip install -r requirements.txt
 
 Initialize the vault
 
-Generates a new master password and stores it encrypted.
-
+Generates a new master password.
 
 
 python vault.py init
 
 ⚠️ The master password is shown only once.
 
-Make sure to save it in your password manager.
-
-
 
 Show the master password
 
 Requires the correct passphrase.
 
-
+DON'T FORGET YOUR PASSPHRASE & DON'T LOSE OR SHARE YOUR VAULT.JSON FILE!!!!!!!!
 
 python vault.py show
 
