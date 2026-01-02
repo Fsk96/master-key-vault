@@ -1,8 +1,8 @@
-\# 🔐 Master Key Vault (Python)
+\# 🔐 Password Generator (Python)
 
 
 
-A simple Python CLI tool to generate and securely store a master password.
+A simple Python CLI tool to generate and securely store a password.
 
 
 
@@ -18,9 +18,9 @@ This project focuses on \*\*secure key handling\*\*, modern cryptography primiti
 
 
 
-\- Generates a \*\*cryptographically secure master password\*\*
+\- Generates a \*\*cryptographically secure password\*\*
 
-\- Protects the master password using a \*\*user-defined passphrase\*\*
+\- Protects the password using a \*\*user-defined passphrase\*\*
 
 \- Stores data \*\*encrypted locally\*\*
 
@@ -44,7 +44,7 @@ This project focuses on \*\*secure key handling\*\*, modern cryptography primiti
 
 \- This tool \*\*does NOT replace a full password manager\*\*
 
-\- If the passphrase is lost, \*\*the master password cannot be recovered\*\*
+\- If the passphrase is lost, \*\*the password cannot be recovered\*\*
 
 \- This project is intended for \*\*educational and personal use\*\*
 
@@ -78,7 +78,7 @@ This project focuses on \*\*secure key handling\*\*, modern cryptography primiti
 
 
 
-master-key-vault/
+password-generator/
 
 ├── vault.py # CLI entry point
 
@@ -106,9 +106,9 @@ master-key-vault/
 
 
 
-git clone https://github.com/Fsk96/master-key-vault.git
+git clone https://github.com/Fsk96/password-generator.git
 
-cd master-key-vault
+cd password-generator
 
 
 
@@ -136,7 +136,7 @@ pip install -r requirements.txt
 
 Initialize the vault
 
-Generates a new master password.
+Generates a new password.
 
 
 python vault.py init
